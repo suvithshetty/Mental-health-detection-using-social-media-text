@@ -1,0 +1,3 @@
+Model,Accuracy
+Naive Bayes (Baseline),0.8020056440233824
+Logistic Regression (Main),0.9154908284620036
